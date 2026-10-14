@@ -1,0 +1,19 @@
+.imageContainer {
+  display: none;
+  // transform: rotateX(30deg) rotateY(-10deg);
+}
+
+// .imageContainer > img {
+//   border-radius: var(--radius);
+// }
+
+@media only screen and (min-width: 1000px) {
+  .imageContainer {
+    display: block;
+    width: 320px;
+    height: 220px;
+    margin-top: 5.5rem;
+    flex: 0 0 auto;
+    position: relative;
+  }
+}
